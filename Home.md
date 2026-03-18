@@ -1,4 +1,4 @@
 Wiki is used for:
-1. early drafts
-2. 📦 archived content
+1. 📝 Early drafts
+2. 📦 Archived content
 
